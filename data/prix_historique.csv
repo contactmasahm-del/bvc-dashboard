@@ -2503,3 +2503,87 @@ date,ticker,cours,volume,societe_bvc,secteur_bvc,variation_pct,recommend_all,not
 2026-12-29,WAA,4931.0,3.0,Wafa Assurance SA,Banques & Finance,0.12,-0.4,Sell
 2026-12-29,WTC,270.0,145560.0,WATEC S.A.,BTP & Ingénierie,-1.46,0.0,Neutral
 2026-12-29,ZDJ,240.0,10.0,Zellidja (Ste) SA,Mines & Matériaux,-0.06,-0.4,Sell
+2026-12-30,ADH,37.99,340003.0,Douja Promotion Groupe Addoha SA,Banques & Finance,-1.32,0.4,Buy
+2026-12-30,ADI,325.0,16520.0,Alliances Developpement Immobiliere (Ste) SA,Banques & Finance,0.0,-0.421,Sell
+2026-12-30,AFI,325.0,287.0,Afric Industries SA,Chimie & Industrie,-0.61,-0.367,Sell
+2026-12-30,AFM,1251.0,2.0,AFMA SA,Banques & Finance,0.08,0.288,Buy
+2026-12-30,AGM,6499.0,5.0,Agma SA,Banques & Finance,-3.0,-0.603,Strong Sell
+2026-12-30,AKT,989.9,3397.0,Akdital,Santé,0.19,-0.221,Sell
+2026-12-30,ALM,1850.0,20.0,Aluminium du Maroc,Équipements & Industrie,0.0,0.379,Buy
+2026-12-30,ARD,425.0,91.0,Aradei Capital SA,Services aux entreprises,-0.7,-0.288,Sell
+2026-12-30,ATH,56.6,413.0,Auto Hall SA,Distribution Spécialisée,1.62,-0.291,Sell
+2026-12-30,ATL,112.1,588.0,AtlantaSanad,Banques & Finance,-0.27,-0.379,Sell
+2026-12-30,ATW,668.0,21793.0,Attijariwafa Bank SA,Banques & Finance,0.6,0.024,Neutral
+2026-12-30,BAL,199.0,5.0,Societe Immobiliere Balima SA,Banques & Finance,0.0,0.021,Neutral
+2026-12-30,BCP,261.0,226986.0,Banque Centrale Populaire SA,Banques & Finance,0.58,0.536,Strong Buy
+2026-12-30,BOA,180.0,403.0,Bank of Africa SA,Banques & Finance,0.0,-0.245,Sell
+2026-12-30,CAP,210.0,47828.0,Cash plus S.A,Services aux entreprises,0.96,0.224,Buy
+2026-12-30,CDM,918.0,230.0,Credit du Maroc (Ste) SA,Banques & Finance,0.66,-0.312,Sell
+2026-12-30,CFG,190.0,1281.0,CFG Bank SA Class A,Banques & Finance,-1.04,-0.333,Sell
+2026-12-30,CIH,306.0,2724.0,Credit Immobilier et Hotelier SA,Banques & Finance,0.29,-0.467,Sell
+2026-12-30,CMA,1290.0,5117.0,Ciments du Maroc SA,Mines & Matériaux,0.78,-0.176,Sell
+2026-12-30,CMG,240.0,20018.0,CMGP GROUP,Équipements & Industrie,0.0,-0.536,Strong Sell
+2026-12-30,CMT,3960.0,3035.0,Compagnie Miniere de Touissit SA,Mines & Matériaux,-1.0,0.445,Buy
+2026-12-30,COL,70.0,183.0,Colorado SA,Chimie & Industrie,0.0,-0.309,Sell
+2026-12-30,CRS,17.5,1728.0,Cartier Saada SA,Agroalimentaire & Biens de consommation,-0.28,-0.421,Sell
+2026-12-30,CSR,172.0,26355.0,COSUMAR SA,Chimie & Industrie,4.24,0.091,Neutral
+2026-12-30,CTM,760.0,2.0,Compagnie de Transport au Maroc SA,Transport & Ports,0.26,-0.491,Sell
+2026-12-30,DHO,40.95,2130.0,Delta Holding SA,BTP & Ingénierie,2.4,-0.4,Sell
+2026-12-30,DIS,26.25,0.0,Diac Salaf,Services Financiers,0.0,0.0,Neutral
+2026-12-30,DLM,40.0,0.0,Delattre Levivier Maroc,BTP & Ingénierie,0.0,0.0,Neutral
+2026-12-30,DRI,3820.0,40.0,DARI Couspate S.A. Class A,Agroalimentaire & Biens de consommation,2.08,-0.242,Sell
+2026-12-30,DWY,729.9,21.0,Disway SA,Distribution,2.37,-0.312,Sell
+2026-12-30,DYT,340.2,40.0,Disty Technologies SA,Distribution,0.06,-0.13,Sell
+2026-12-30,EQD,1550.0,3045.0,Societe d'Equipement Domestique et Menager SA,Banques & Finance,5.44,0.603,Strong Buy
+2026-12-30,FBR,299.0,180.0,Fenie Brossette (Ste) SA,Distribution,7.61,0.203,Buy
+2026-12-30,GAZ,3600.0,8871.0,Afriquia Gaz,Distribution,-1.37,-0.064,Neutral
+2026-12-30,GTM,544.0,15124.0,Societe Generale des Travaux du Maroc,BTP & Ingénierie,0.29,-0.376,Sell
+2026-12-30,HPS,518.0,155.0,Hightech Payment Systems SA,Logiciels & Services IT,0.0,-0.133,Sell
+2026-12-30,IAM,91.8,610923.0,Maroc Telecom SA,Télécoms,0.99,0.312,Buy
+2026-12-30,IBC,45.1,2.0,IBMaroc.com,Logiciels & Services IT,0.22,-0.467,Sell
+2026-12-30,IMO,90.54,966.0,Immorente Invest SA,Banques & Finance,-0.51,-0.558,Strong Sell
+2026-12-30,INV,100.0,100.0,Involys SA,Logiciels & Services IT,0.0,-0.491,Sell
+2026-12-30,JET,1410.0,5206.0,Jet Contractors SA,BTP & Ingénierie,-0.7,-0.27,Sell
+2026-12-30,LBG,5000.0,114.0,Label Vie Groupe,Distribution Spécialisée,0.0,-0.333,Sell
+2026-12-30,LBV,3650.0,0.0,Label Vie,Distribution,0.0,0.0,Neutral
+2026-12-30,LES,265.0,227.0,Lesieur Cristal SA,Agroalimentaire & Biens de consommation,3.92,0.045,Neutral
+2026-12-30,LHM,1570.0,2721.0,Holcim Maroc S.A,Mines & Matériaux,0.26,-0.309,Sell
+2026-12-30,LPH,330.0,32284.0,Laprophan,Pharmacie,0.0,0.262,Buy
+2026-12-30,M2M,331.0,27.0,M2M Group SA,Logiciels & Services IT,0.27,-0.264,Sell
+2026-12-30,MAB,900.0,1.0,Maghrebail SA,Banques & Finance,0.56,0.47,Buy
+2026-12-30,MDP,20.99,622.0,Med Paper SA,Chimie & Industrie,0.43,-0.021,Neutral
+2026-12-30,MIC,735.0,5.0,Microdata SA,Logiciels & Services IT,-2.65,-0.512,Strong Sell
+2026-12-30,MLE,337.0,2.0,Maroc Leasing SA,Banques & Finance,0.27,-0.467,Sell
+2026-12-30,MNG,1141.0,2666.0,Managem SA,Mines & Matériaux,0.97,-0.309,Sell
+2026-12-30,MOX,344.9,38.0,Maghreb Oxygene SA,Chimie & Industrie,9.46,-0.267,Sell
+2026-12-30,MSA,770.0,4881.0,Marsa Maroc SA,Transport & Ports,0.65,0.024,Neutral
+2026-12-30,MUT,235.0,208.0,Mutandis SCA,Agroalimentaire & Biens de consommation,0.0,0.379,Buy
+2026-12-30,NEJ,6000.0,1.0,Auto Nejma,Distribution Spécialisée,-0.68,0.376,Buy
+2026-12-30,NKL,44.7,39.0,Ennakl,Distribution Spécialisée,0.11,-0.112,Sell
+2026-12-30,NRJ,205.4,11266.0,Jet Energy,BTP & Ingénierie,0.2,0.125,Buy
+2026-12-30,OUL,1062.0,5.0,Les Eaux Minerales d'Oulmes SA,Agroalimentaire & Biens de consommation,0.0,-0.558,Strong Sell
+2026-12-30,PRO,1440.0,31.0,Promopharm SA,Pharmacie,0.0,0.445,Buy
+2026-12-30,RDS,160.0,2080.0,Residences Dar Saada S.A.,Banques & Finance,0.63,-0.355,Sell
+2026-12-30,REB,85.0,10.0,Rebab Company SA Limited,Mines & Matériaux,-5.42,-0.4,Sell
+2026-12-30,RIS,300.0,186.0,Risma SA,Loisirs & Hôtellerie,1.35,0.112,Buy
+2026-12-30,S2M,443.0,565.0,Societe Maghrebine de Monetique SA,Logiciels & Services IT,0.45,-0.042,Neutral
+2026-12-30,SAH,3400.0,2468.0,Sanlam Maroc,Banques & Finance,0.0,0.491,Buy
+2026-12-30,SAM,241.0,0.0,Samir,Énergie & Pétrole,0.0,0.0,Neutral
+2026-12-30,SBM,1820.0,5910.0,Societe des Boissons du Maroc SA,Agroalimentaire & Biens de consommation,-4.21,-0.603,Strong Sell
+2026-12-30,SID,1750.0,1186.0,SONASID SA,Mines & Matériaux,0.29,-0.4,Sell
+2026-12-30,SLF,415.0,354.0,Salafin SA,Banques & Finance,-3.49,-0.2,Sell
+2026-12-30,SMI,3005.0,243.0,Societe Metallurgique d'Imiter SA,Mines & Matériaux,-3.0,-0.467,Sell
+2026-12-30,SNA,42.78,225.0,Stokvis Nord Afrique (Ste) SA,Distribution,0.99,-0.242,Sell
+2026-12-30,SNP,234.1,149.0,Nationale d'Electrolyse et de Petrochimie (Ste) SA,Chimie & Industrie,1.32,-0.309,Sell
+2026-12-30,SOT,309.95,4.0,Sothema,Pharmacie,-0.27,-0.176,Sell
+2026-12-30,SRM,400.0,11.0,Societe de Realisations Mecaniques SA,Distribution,0.0,-0.558,Strong Sell
+2026-12-30,STR,120.0,202.0,STROC Industrie SA,BTP & Ingénierie,0.0,-0.421,Sell
+2026-12-30,T2S,206.0,7220.0,T2S Group Holding,Distribution,0.0,0.231,Buy
+2026-12-30,TGC,581.0,13839.0,Travaux Generaux de Construction de Casablanca S.A.,BTP & Ingénierie,1.04,-0.176,Sell
+2026-12-30,TMA,1150.0,5988.0,TotalEnergies Marketing Maroc,Distribution Spécialisée,0.0,-0.4,Sell
+2026-12-30,TQM,1376.0,224.0,TAQA Morocco SA,Énergie & Services publics,-0.29,-0.467,Sell
+2026-12-30,UMR,185.0,1.0,Unimer SA,Agroalimentaire & Biens de consommation,-1.33,0.309,Buy
+2026-12-30,VCN,287.0,336.0,Vicenne,Distribution,1.06,-0.088,Neutral
+2026-12-30,WAA,5078.0,12.0,Wafa Assurance SA,Banques & Finance,2.98,-0.291,Sell
+2026-12-30,WTC,260.85,67082.0,WATEC S.A.,BTP & Ingénierie,-3.39,0.0,Neutral
+2026-12-30,ZDJ,240.0,10.0,Zellidja (Ste) SA,Mines & Matériaux,-0.06,-0.4,Sell
